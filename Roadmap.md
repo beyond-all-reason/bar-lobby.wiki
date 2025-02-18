@@ -16,13 +16,13 @@ The set of milestones and their scope is not set in stone, it's a living documen
 ### Features
 
 - [X] Replays
-- [ ] Reliable (and cheap) downloads #309
-- Working installers for windows and linux
-  - Need to verify that install paths are properly set up
-- Map browser
-- Error logs upload
-- Dev console shortcut available in production build
-- Custom single player games creation (mod option, adding ai)
+- [ ] Reliable (and cheap) downloads [#309](https://github.com/beyond-all-reason/bar-lobby/issues/309)
+- [X] Working installers for windows and linux
+  - [ ] Need to verify that install paths are properly set up
+- [X] Map browser
+- [ ] Error logs upload
+- [ ] Dev console shortcut available in production build
+- [X] Custom single player games creation (mod option, adding ai)
 
 ## Milestone 2: Refinement of basic single player
 
@@ -34,9 +34,9 @@ The set of milestones and their scope is not set in stone, it's a living documen
 
 ### Features
 
-- Auto updates of lobby software
-- Dynamic configuration of engine/base game version without lobby update
-- Internationalization (I18N) support infrastructure
+- [ ] Auto updates of lobby software
+- [ ] Dynamic configuration of engine/base game version without lobby update [#291](https://github.com/beyond-all-reason/bar-lobby/issues/291)
+- [ ] Internationalization (I18N) support infrastructure
 
 ## Milestone 3: Multiplayer with matchmaking only
 
@@ -47,7 +47,7 @@ The set of milestones and their scope is not set in stone, it's a living documen
 
 ### Features
 
-- Basic Telemetry support
-- Parties
-- Social features (chat, friends)
-- Not ranked matchmaking
+- [ ] Basic Telemetry support [#54](https://github.com/beyond-all-reason/bar-lobby/issues/54)
+- [ ] Parties
+- [ ] Social features (chat, friends)
+- [ ] Not ranked matchmaking
