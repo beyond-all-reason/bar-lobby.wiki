@@ -15,8 +15,8 @@ The set of milestones and their scope is not set in stone, it's a living documen
 
 ### Features
 
-- Replays
-- Reliable (and cheap) downloads
+- [X] Replays
+- [ ] Reliable (and cheap) downloads #309
 - Working installers for windows and linux
   - Need to verify that install paths are properly set up
 - Map browser
