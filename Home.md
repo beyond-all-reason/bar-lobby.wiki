@@ -1,1 +1,3 @@
-Welcome to the bar-lobby wiki!
+# BAR development documentation
+
+[[Roadmap]]
