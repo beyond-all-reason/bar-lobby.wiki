@@ -6,6 +6,8 @@ This document contains the roadmap for the new lobby client to the extent it has
 
 ## Milestone 1: Basic single player launch
 
+[Progress](https://github.com/beyond-all-reason/bar-lobby/milestone/3)
+
 This version is not intended for being publicly announced but as an alpha version for testing.
 
 ### Goal
@@ -17,14 +19,16 @@ Have a client that can be installed and used to play the single player game mode
 - [X] Single player game modes (Scenario, Skirmish, Raptors & Scavengers)
 - [X] Replays
 - [X] Map browser
-- [ ] Working installers for windows and linux (Need to verify that install paths are properly set up)
+- [ ] Working installers for windows and linux (Need to verify that install paths are properly set up) [#310](https://github.com/beyond-all-reason/bar-lobby/issues/310)
 
 ### Dev Features
-- [ ] Dev console shortcut available in production build
-- [ ] Error logs upload
+- [ ] Dev console shortcut available in production build [#312](https://github.com/beyond-all-reason/bar-lobby/issues/312)
+- [ ] Error logs upload [#311](https://github.com/beyond-all-reason/bar-lobby/issues/311)
 - [ ] Reliable (and cheap) downloads [#309](https://github.com/beyond-all-reason/bar-lobby/issues/309)
 
 ## Milestone 2: Refinement of basic single player
+
+[Progress](https://github.com/beyond-all-reason/bar-lobby/milestone/4)
 
 This version is not intended for being publicly announced but as an alpha version for testing.
 
@@ -34,14 +38,16 @@ Have a client that has a working auto-update, so no manual re-installs are neede
 
 ### Features
 
-- [ ] The lobby client automatically updates to the newest available version
+- [ ] The lobby client automatically updates to the newest available version [#314](https://github.com/beyond-all-reason/bar-lobby/issues/314)
 
 ### Dev Features
 
 - [ ] Dynamic configuration of engine/base game version without lobby update [#291](https://github.com/beyond-all-reason/bar-lobby/issues/291)
-- [ ] Internationalization (I18N) support infrastructure
+- [ ] Internationalization (I18N) support infrastructure [#316](https://github.com/beyond-all-reason/bar-lobby/issues/316)
 
 ## Milestone 3: Multiplayer with matchmaking only
+
+[Progress](https://github.com/beyond-all-reason/bar-lobby/milestone/5)
 
 This version is not intended for being publicly announced but as an alpha version for testing. However, since testing the matchmaking requires quite some player base, the audience will be significantly bigger than for the previous versions.
 
