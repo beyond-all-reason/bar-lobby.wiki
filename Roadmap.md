@@ -59,8 +59,8 @@ Have a client that supports unranked multiplayer games via matchmaking for the g
 
 - [ ] Multiplayer matches via matchmaking for modes 1v1, 3v3 and FFA(5)
 - [ ] Party system
-- [X] Friend system
-- [X] Chat functionality
+- [ ] Friend system
+- [ ] Chat functionality
 
 ### Dev Features
 
