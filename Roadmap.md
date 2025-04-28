@@ -22,9 +22,9 @@ Have a client that can be installed and used to play the single player game mode
 - [ ] Working installers for windows and linux (Need to verify that install paths are properly set up) [#310](https://github.com/beyond-all-reason/bar-lobby/issues/310)
 
 ### Dev Features
-- [ ] Dev console shortcut available in production build [#312](https://github.com/beyond-all-reason/bar-lobby/issues/312)
-- [ ] Error logs upload [#311](https://github.com/beyond-all-reason/bar-lobby/issues/311)
-- [ ] Reliable (and cheap) downloads [#309](https://github.com/beyond-all-reason/bar-lobby/issues/309)
+- [X] Dev console shortcut available in production build [#312](https://github.com/beyond-all-reason/bar-lobby/issues/312)
+- [X] Error logs upload [#311](https://github.com/beyond-all-reason/bar-lobby/issues/311)
+- [X] Reliable (and cheap) downloads [#309](https://github.com/beyond-all-reason/bar-lobby/issues/309)
 
 ## Milestone 2: Refinement of basic single player
 
