@@ -6,7 +6,7 @@ This document contains the roadmap for the new lobby client to the extent it has
 
 ## Milestone 1: Basic single player launch
 
-[Progress](https://github.com/beyond-all-reason/bar-lobby/milestone/3)
+[Done 🎉](https://github.com/beyond-all-reason/bar-lobby/milestone/3) 
 
 This version is not intended for being publicly announced but as an alpha version for testing.
 
