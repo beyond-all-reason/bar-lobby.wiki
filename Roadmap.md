@@ -19,7 +19,7 @@ Have a client that can be installed and used to play the single player game mode
 - [X] Single player game modes (Scenario, Skirmish, Raptors & Scavengers)
 - [X] Replays
 - [X] Map browser
-- [ ] Working installers for windows and linux (Need to verify that install paths are properly set up) [#310](https://github.com/beyond-all-reason/bar-lobby/issues/310)
+- [X] Working installers for windows and linux (Need to verify that install paths are properly set up) [#310](https://github.com/beyond-all-reason/bar-lobby/issues/310)
 
 ### Dev Features
 - [X] Dev console shortcut available in production build [#312](https://github.com/beyond-all-reason/bar-lobby/issues/312)
