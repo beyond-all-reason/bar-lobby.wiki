@@ -38,7 +38,7 @@ Have a client that has a working auto-update, so no manual re-installs are neede
 
 ### Features
 
-- [ ] The lobby client automatically updates to the newest available version [#314](https://github.com/beyond-all-reason/bar-lobby/issues/314)
+- [X] The lobby client automatically updates to the newest available version [#314](https://github.com/beyond-all-reason/bar-lobby/issues/314)
 
 ### Dev Features
 
