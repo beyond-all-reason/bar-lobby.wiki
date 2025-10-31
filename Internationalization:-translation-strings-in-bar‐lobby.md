@@ -72,5 +72,7 @@ As can be seen in the guide, [interpolated strings](https://vue-i18n.intlify.dev
 ```ts
 //inside the component
 <Team :display-name="t('lobby.team-is-ready', {id:12})" />
+//or
+<Team>{{ t('lobby.team-is-ready', {id:12}) }}</Team>
 ```
 Which would result in this "Team" component receiving a ``display-name`` property with "Team 12 is ready!" as a string for this particular language.
