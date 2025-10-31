@@ -67,10 +67,10 @@ As a convention, the generated path to the translation string should match where
 As can be seen in the guide, [interpolated strings](https://vue-i18n.intlify.dev/guide/essentials/syntax.html#interpolations) are a powerful way to provide flexibility to translation. Make sure to use these when appropriate so the translations will make more sense in all languages.
 ```ts
 //inside the language file
-"team-id": "Team {id}"
+"team-is-ready": "Team {id} is ready!"
 ```
 ```ts
 //inside the component
-<Team :display-name="t('lobby.team-id', {id:12})" />
+<Team :display-name="t('lobby.team-is-ready', {id:12})" />
 ```
-Which would result in this "Team" component receiving a ``display-name`` property with "Team 12" as a string for this particular language.
+Which would result in this "Team" component receiving a ``display-name`` property with "Team 12 is ready!" as a string for this particular language.
