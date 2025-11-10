@@ -33,9 +33,11 @@ const tooltips = {
 ```
 
 ## Inside ``.ts`` Files
-If for some reason you need a translation string from within a non-SFC file (for example, ``tachyon.store.ts``), the method to access it is slightly different. First, near the top of the file, you need to create a ``i18n`` constant to access the library. Then you can access the translation function with ``i18n.global.t()``.
+If for some reason you need a translation string from within a non-SFC file (for example, ``tachyon.store.ts``), the method to access it is slightly different. First, import ``setupI18n`` and then near the top of the file, you need to create a ``i18n`` constant to access the library. Then you can access the translation function with ``i18n.global.t()``.
 For example:
 ```ts
+import { setupI18n } from "@renderer/i18n";
+...
 const i18n = setupI18n();
 let myString = i18n.global.t('path.to.my.string');
 ```
