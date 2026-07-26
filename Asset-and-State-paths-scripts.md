@@ -2,6 +2,8 @@ As can be seen [in the main repository README](https://github.com/beyond-all-rea
 
 If you are doing this with any regularity, it may be useful to have a script that will assist with setting these. This page will hold examples of those scripts since they are not committed to the main repository.
 
+Note; there is also a `start:multi [number]` script, which will launch the number of clients requested with separate `state` and `assets` default paths. The default is 2 clients.
+
 # Powershell
 - File: `.set_vars.ps1`
 - Author: [Hectate](https://github.com/Hectate)
