@@ -1,7 +1,3 @@
-**Note: This version is a draft reflective of pending changes. This notice will be removed when those changes are applied. You can view past revisions to this file in the meantime.**
-
-***
-
 # Internationalization
 A core requirement for the development of ``bar-lobby`` is that it natively supports translations anywhere the text will be displayed to the user. Thankfully, due to the nature of our Vue-based reactive UI, we can swap strings between languages easily using the ``vue-i18n`` library. For further reading of how to use the library specifically, [you can review its guide](https://vue-i18n.intlify.dev/guide/essentials/started.html).
 
