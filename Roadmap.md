@@ -1,3 +1,6 @@
+# Depreciation note
+This document is depreciated, and is kept for historical reasons at this time. There is not currently an outright public roadmap. In the meantime, refer to any [Open Issues](https://github.com/beyond-all-reason/bar-lobby/issues) for development priorities and fixes available for public development.
+
 # Overview
 
 This document contains the roadmap for the new lobby client to the extent it has been discussed/decided already and will be updated as the discussions and development progress. Details listed here might still be subject to change, if needed.
@@ -42,12 +45,12 @@ Have a client that has a working auto-update, so no manual re-installs are neede
 
 ### Dev Features
 
-- [ ] Dynamic configuration of engine/base game version without lobby update [#291](https://github.com/beyond-all-reason/bar-lobby/issues/291)
+- [X] Dynamic configuration of engine/base game version without lobby update [#291](https://github.com/beyond-all-reason/bar-lobby/issues/291)
 - [ ] Internationalization (I18N) support infrastructure [#316](https://github.com/beyond-all-reason/bar-lobby/issues/316)
 
 ## Milestone 3: Multiplayer with matchmaking only
 
-[Progress](https://github.com/beyond-all-reason/bar-lobby/milestone/5)
+[Done 🎉](https://github.com/beyond-all-reason/bar-lobby/milestone/5)
 
 This version is not intended for being publicly announced but as an alpha version for testing. However, since testing the matchmaking requires quite some player base, the audience will be significantly bigger than for the previous versions.
 
@@ -61,7 +64,3 @@ Have a client that supports unranked multiplayer games via matchmaking for the g
 - [X] Party system
 - [X] Friend system
 - [X] Chat functionality
-
-### Dev Features
-
-- [ ] Basic Telemetry support [#54](https://github.com/beyond-all-reason/bar-lobby/issues/54)
